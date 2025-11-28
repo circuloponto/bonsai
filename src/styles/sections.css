@@ -375,10 +375,6 @@
   padding: 0;
 }
 
-.instrument-item:hover {
-  background: rgba(245, 243, 239, 0.03);
-}
-
 .instrument-image {
   position: relative;
   width: 100%;
@@ -397,8 +393,6 @@
 }
 
 .instrument-item:hover .instrument-image img {
-  filter: grayscale(0%) contrast(1);
-  opacity: 1;
   transform: scale(1.05);
 }
 
